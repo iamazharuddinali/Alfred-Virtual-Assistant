@@ -22,7 +22,7 @@ def speak(text):
 def aiProcess(command):
     client = GeminiClient(api_key=gemini_api)
     completion = client.chat.completions.create(
-        model="gemini-1.5-flash",
+        model="gemini-2.5-flash",
         messages=[
             {"role": "system", "content": "You are a virtual assistant named Alfred skilled in general tasks like Alexa and Google Assistant"},
             {"role": "user", "content": command}
