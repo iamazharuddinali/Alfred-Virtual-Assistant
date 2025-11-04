@@ -49,7 +49,7 @@ if __name__ == "__main__":
     client = GeminiClient(api_key=api_key)
 
     completion = client.chat.completions.create(
-        model="gemini-1.5-flash",
+        model="gemini-2.5-flash",
         messages=[
             {"role": "system", "content": "You are a virtual assistant named Jarvis skilled in general tasks like Alexa and Google Assistant"},
             {"role": "user", "content": "what is coding"}
