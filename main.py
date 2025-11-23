@@ -9,7 +9,7 @@ from client import GeminiClient
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
 newsapi = "3c7107c604a2496e90e46d5a9ad57fb2"
-gemini_api = "AIzaSyBT_Xg9JVjknOWcT87dur3315E45gsaCTU"
+gemini_api = "AIzaSyB099yiooz9cCwI16t4n2LLF98QIC-LI0I"
 
 # Initialize your custom Gemini client
 genai.configure(api_key=gemini_api)
