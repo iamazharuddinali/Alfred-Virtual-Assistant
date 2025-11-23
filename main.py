@@ -80,7 +80,7 @@ def processCommand(c):
 
 if __name__ == "__main__":
     speak("Alfred is now online.")
-    print("Alfred is ready! Say 'Alfred' to wake me up, or 'stop' to exit.")
+    # print("Alfred is ready! Say 'Alfred' to wake me up, or 'stop' to exit.")
     
     try:
         while True:
