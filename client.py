@@ -51,7 +51,7 @@ if __name__ == "__main__":
     completion = client.chat.completions.create(
         model="gemini-2.5-flash",
         messages=[
-            {"role": "system", "content": "You are a virtual assistant named Jarvis skilled in general tasks like Alexa and Google Assistant"},
+            {"role": "system", "content": "You are a virtual assistant named Alfred skilled in general tasks like Alexa and Google Assistant"},
             {"role": "user", "content": "what is coding"}
         ]
     )
