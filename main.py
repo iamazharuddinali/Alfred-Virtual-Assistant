@@ -5,11 +5,15 @@ import musicLibrary
 import requests 
 import google.generativeai as genai # Import your custom client
 from client import GeminiClient 
+import os
+from dotenv import load_dotenv
 
+load_dotenv()
+    
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
-newsapi = "3c7107c604a2496e90e46d5a9ad57fb2"
-gemini_api = "AIzaSyB099yiooz9cCwI16t4n2LLF98QIC-LI0I"
+newsapi = os.getenv("NEWS_API")
+gemini_api = os.getenv("GEMINI_API")
 
 # Initialize your custom Gemini client
 genai.configure(api_key=gemini_api)
